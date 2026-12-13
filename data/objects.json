@@ -1,0 +1,1149 @@
+{
+ "objects": [
+  {
+   "id": "alatau-vista",
+   "kind": "residential",
+   "name": "Alatau Vista",
+   "developerId": "alatau-dev",
+   "developerName": "Alatau Development",
+   "anchor": [
+    76.9052,
+    43.2012
+   ],
+   "heading": -8,
+   "footprint": [
+    [
+     76.90436858885367,
+     43.20060682566006
+    ],
+    [
+     76.9062234989685,
+     43.20079685720287
+    ],
+    [
+     76.90605885226377,
+     43.20165084332036
+    ],
+    [
+     76.90420394214894,
+     43.20146081177755
+    ],
+    [
+     76.90436858885367,
+     43.20060682566006
+    ]
+   ],
+   "className": "Бизнес+",
+   "deadline": "IV кв. 2027",
+   "priceFromPerM2": 720000,
+   "priceFrom": 27230000,
+   "description": "Три башни на линии предгорий: панорамы Заилийского Алатау с 4-го этажа, двор без машин, травертин и бронза на фасадах, лобби с двойной высотой.",
+   "highlights": [
+    "Панорама гор или города — у 74% квартир",
+    "Двор-парк 0,8 га",
+    "Подземный паркинг",
+    "Потолки 3,0 м"
+   ],
+   "model": "/models/alatau-vista.glb",
+   "height": 82.20000000000002,
+   "sections": [
+    {
+     "id": "A",
+     "offset": [
+      -44,
+      -6
+     ],
+     "rotation": 0,
+     "width": 23.8,
+     "depth": 17,
+     "floors": 22,
+     "groundFloorHeight": 5.4,
+     "floorHeight": 3.2,
+     "units": [
+      {
+       "n": 1,
+       "facade": "front",
+       "t": 0.21428571428571427,
+       "rooms": 2,
+       "area": 65.5
+      },
+      {
+       "n": 2,
+       "facade": "front",
+       "t": 0.5,
+       "rooms": 2,
+       "area": 66.6
+      },
+      {
+       "n": 3,
+       "facade": "front",
+       "t": 0.7857142857142857,
+       "rooms": 2,
+       "area": 65.7
+      },
+      {
+       "n": 4,
+       "facade": "right",
+       "t": 0.5,
+       "rooms": 3,
+       "area": 95.8
+      },
+      {
+       "n": 5,
+       "facade": "back",
+       "t": 0.21428571428571427,
+       "rooms": 2,
+       "area": 64.1
+      },
+      {
+       "n": 6,
+       "facade": "back",
+       "t": 0.5,
+       "rooms": 2,
+       "area": 71.2
+      },
+      {
+       "n": 7,
+       "facade": "back",
+       "t": 0.7857142857142857,
+       "rooms": 2,
+       "area": 68.1
+      },
+      {
+       "n": 8,
+       "facade": "left",
+       "t": 0.5,
+       "rooms": 4,
+       "area": 117.8
+      }
+     ]
+    },
+    {
+     "id": "B",
+     "offset": [
+      0,
+      -22
+     ],
+     "rotation": 0,
+     "width": 34,
+     "depth": 16,
+     "floors": 18,
+     "groundFloorHeight": 5.4,
+     "floorHeight": 3.2,
+     "units": [
+      {
+       "n": 1,
+       "facade": "front",
+       "t": 0.15,
+       "rooms": 1,
+       "area": 38.8
+      },
+      {
+       "n": 2,
+       "facade": "front",
+       "t": 0.35,
+       "rooms": 2,
+       "area": 72.9
+      },
+      {
+       "n": 3,
+       "facade": "front",
+       "t": 0.65,
+       "rooms": 1,
+       "area": 38.2
+      },
+      {
+       "n": 4,
+       "facade": "front",
+       "t": 0.85,
+       "rooms": 2,
+       "area": 67.5
+      },
+      {
+       "n": 5,
+       "facade": "back",
+       "t": 0.15,
+       "rooms": 2,
+       "area": 69.3
+      },
+      {
+       "n": 6,
+       "facade": "back",
+       "t": 0.35,
+       "rooms": 1,
+       "area": 48.2
+      },
+      {
+       "n": 7,
+       "facade": "back",
+       "t": 0.65,
+       "rooms": 1,
+       "area": 43.7
+      },
+      {
+       "n": 8,
+       "facade": "back",
+       "t": 0.85,
+       "rooms": 2,
+       "area": 67.7
+      }
+     ]
+    },
+    {
+     "id": "C",
+     "offset": [
+      44,
+      -6
+     ],
+     "rotation": 0,
+     "width": 23.8,
+     "depth": 17,
+     "floors": 25,
+     "groundFloorHeight": 5.4,
+     "floorHeight": 3.2,
+     "units": [
+      {
+       "n": 1,
+       "facade": "front",
+       "t": 0.21428571428571427,
+       "rooms": 2,
+       "area": 62.5
+      },
+      {
+       "n": 2,
+       "facade": "front",
+       "t": 0.5,
+       "rooms": 1,
+       "area": 38.5
+      },
+      {
+       "n": 3,
+       "facade": "front",
+       "t": 0.7857142857142857,
+       "rooms": 1,
+       "area": 38.1
+      },
+      {
+       "n": 4,
+       "facade": "right",
+       "t": 0.5,
+       "rooms": 3,
+       "area": 91.2
+      },
+      {
+       "n": 5,
+       "facade": "back",
+       "t": 0.21428571428571427,
+       "rooms": 2,
+       "area": 71.7
+      },
+      {
+       "n": 6,
+       "facade": "back",
+       "t": 0.5,
+       "rooms": 2,
+       "area": 69.7
+      },
+      {
+       "n": 7,
+       "facade": "back",
+       "t": 0.7857142857142857,
+       "rooms": 1,
+       "area": 39.8
+      },
+      {
+       "n": 8,
+       "facade": "left",
+       "t": 0.5,
+       "rooms": 4,
+       "area": 125.1
+      }
+     ]
+    }
+   ],
+   "palette": "travertine",
+   "baseElevation": 959.4
+  },
+  {
+   "id": "medeu-park",
+   "kind": "residential",
+   "name": "Medeu Park Residence",
+   "developerId": "alatau-dev",
+   "developerName": "Alatau Development",
+   "anchor": [
+    76.9566,
+    43.2118
+   ],
+   "heading": 6,
+   "footprint": [
+    [
+     76.95578589873129,
+     43.21148299357812
+    ],
+    [
+     76.95730587920148,
+     43.211366558710665
+    ],
+    [
+     76.95740894783692,
+     43.212081270816576
+    ],
+    [
+     76.95588896736673,
+     43.21219770568403
+    ],
+    [
+     76.95578589873129,
+     43.21148299357812
+    ]
+   ],
+   "className": "Премиум",
+   "deadline": "II кв. 2027",
+   "priceFromPerM2": 1150000,
+   "priceFrom": 66670000,
+   "description": "Клубный квартал из трёх домов у подножия Медеу: графитовый фасад с ламелями из дерева, террасы, приватный SPA и прогулочная зона вдоль реки.",
+   "highlights": [
+    "Всего 140 резиденций",
+    "Террасы до 40 м²",
+    "SPA и фитнес для жителей",
+    "5 мин до Медеу"
+   ],
+   "model": "/models/medeu-park.glb",
+   "height": 42.4,
+   "sections": [
+    {
+     "id": "1",
+     "offset": [
+      -30,
+      8
+     ],
+     "rotation": -12,
+     "width": 27.2,
+     "depth": 15,
+     "floors": 9,
+     "groundFloorHeight": 5,
+     "floorHeight": 3.4,
+     "units": [
+      {
+       "n": 1,
+       "facade": "front",
+       "t": 0.1875,
+       "rooms": 2,
+       "area": 64
+      },
+      {
+       "n": 2,
+       "facade": "front",
+       "t": 0.5625,
+       "rooms": 2,
+       "area": 62.9
+      },
+      {
+       "n": 3,
+       "facade": "front",
+       "t": 0.8125,
+       "rooms": 2,
+       "area": 72.1
+      },
+      {
+       "n": 4,
+       "facade": "back",
+       "t": 0.3125,
+       "rooms": 4,
+       "area": 124.4
+      },
+      {
+       "n": 5,
+       "facade": "back",
+       "t": 0.8125,
+       "rooms": 3,
+       "area": 102.2
+      }
+     ]
+    },
+    {
+     "id": "2",
+     "offset": [
+      0,
+      -10
+     ],
+     "rotation": 0,
+     "width": 27.2,
+     "depth": 15,
+     "floors": 12,
+     "groundFloorHeight": 5,
+     "floorHeight": 3.4,
+     "units": [
+      {
+       "n": 1,
+       "facade": "front",
+       "t": 0.1875,
+       "rooms": 3,
+       "area": 88.2
+      },
+      {
+       "n": 2,
+       "facade": "front",
+       "t": 0.5625,
+       "rooms": 2,
+       "area": 59.7
+      },
+      {
+       "n": 3,
+       "facade": "front",
+       "t": 0.8125,
+       "rooms": 2,
+       "area": 72.1
+      },
+      {
+       "n": 4,
+       "facade": "back",
+       "t": 0.3125,
+       "rooms": 3,
+       "area": 99.5
+      },
+      {
+       "n": 5,
+       "facade": "back",
+       "t": 0.8125,
+       "rooms": 4,
+       "area": 112.6
+      }
+     ]
+    },
+    {
+     "id": "3",
+     "offset": [
+      30,
+      8
+     ],
+     "rotation": 12,
+     "width": 27.2,
+     "depth": 15,
+     "floors": 10,
+     "groundFloorHeight": 5,
+     "floorHeight": 3.4,
+     "units": [
+      {
+       "n": 1,
+       "facade": "front",
+       "t": 0.1875,
+       "rooms": 2,
+       "area": 57.2
+      },
+      {
+       "n": 2,
+       "facade": "front",
+       "t": 0.5625,
+       "rooms": 3,
+       "area": 89.9
+      },
+      {
+       "n": 3,
+       "facade": "front",
+       "t": 0.8125,
+       "rooms": 2,
+       "area": 59.9
+      },
+      {
+       "n": 4,
+       "facade": "back",
+       "t": 0.3125,
+       "rooms": 3,
+       "area": 106.8
+      },
+      {
+       "n": 5,
+       "facade": "back",
+       "t": 0.8125,
+       "rooms": 4,
+       "area": 112.3
+      }
+     ]
+    }
+   ],
+   "palette": "graphite",
+   "baseElevation": 999.3
+  },
+  {
+   "id": "tau-galleria",
+   "kind": "mall",
+   "name": "Tau Galleria",
+   "developerId": "alatau-dev",
+   "developerName": "Alatau Development",
+   "anchor": [
+    76.9178,
+    43.2098
+   ],
+   "heading": -8,
+   "footprint": [
+    [
+     76.91689867179802,
+     43.2091815330375
+    ],
+    [
+     76.91890030435297,
+     43.20938656707053
+    ],
+    [
+     76.91870132820198,
+     43.2104184669625
+    ],
+    [
+     76.91669969564703,
+     43.21021343292947
+    ],
+    [
+     76.91689867179802,
+     43.2091815330375
+    ]
+   ],
+   "className": "ТРЦ",
+   "deadline": "Открыт",
+   "priceFromPerM2": 0,
+   "priceFrom": 0,
+   "description": "Торговая галерея с атриумом под стеклянным сводом: 160 магазинов, фуд-холл, кинотеатр, терраса с видом на горы.",
+   "highlights": [
+    "86 000 м² GLA",
+    "160 магазинов",
+    "Паркинг на 1 400 мест",
+    "Кинотеатр IMAX"
+   ],
+   "model": "/models/tau-galleria.glb",
+   "height": 26,
+   "sections": [],
+   "palette": "glass",
+   "baseElevation": 917.9
+  },
+  {
+   "id": "central-stadium",
+   "kind": "stadium",
+   "name": "Центральный стадион",
+   "developerId": "city",
+   "developerName": "г. Алматы",
+   "anchor": [
+    76.9241,
+    43.2384
+   ],
+   "heading": 0,
+   "footprint": [
+    [
+     76.92286691936324,
+     43.23727711103126
+    ],
+    [
+     76.92533308063675,
+     43.23727711103126
+    ],
+    [
+     76.92533308063675,
+     43.239522888968736
+    ],
+    [
+     76.92286691936324,
+     43.239522888968736
+    ],
+    [
+     76.92286691936324,
+     43.23727711103126
+    ]
+   ],
+   "className": "Стадион",
+   "deadline": "23 800 мест",
+   "priceFromPerM2": 0,
+   "priceFrom": 3000,
+   "description": "Главная арена города. Выберите сектор — и посмотрите на поле с вашего места ещё до покупки билета.",
+   "highlights": [
+    "32 сектора",
+    "4 ценовые категории",
+    "Вид с места до покупки",
+    "Навес над западной трибуной"
+   ],
+   "model": "/models/central-stadium.glb",
+   "height": 34,
+   "sections": [],
+   "palette": "stadium",
+   "baseElevation": 838.3
+  }
+ ],
+ "pois": [
+  {
+   "id": "sch-1",
+   "name": "Школа-гимназия № 159",
+   "category": "school",
+   "lngLat": [
+    76.9091,
+    43.2035
+   ]
+  },
+  {
+   "id": "sch-2",
+   "name": "Международная школа «Мирас»",
+   "category": "school",
+   "lngLat": [
+    76.8985,
+    43.1968
+   ]
+  },
+  {
+   "id": "sch-3",
+   "name": "Лицей № 165",
+   "category": "school",
+   "lngLat": [
+    76.9235,
+    43.2061
+   ]
+  },
+  {
+   "id": "sch-4",
+   "name": "Школа № 54",
+   "category": "school",
+   "lngLat": [
+    76.9512,
+    43.2148
+   ]
+  },
+  {
+   "id": "sch-5",
+   "name": "Haileybury Almaty",
+   "category": "school",
+   "lngLat": [
+    76.9472,
+    43.2068
+   ]
+  },
+  {
+   "id": "kg-1",
+   "name": "Детский сад «Алтын бесік»",
+   "category": "kindergarten",
+   "lngLat": [
+    76.9021,
+    43.2049
+   ]
+  },
+  {
+   "id": "kg-2",
+   "name": "Детский сад «Балапан»",
+   "category": "kindergarten",
+   "lngLat": [
+    76.9603,
+    43.2095
+   ]
+  },
+  {
+   "id": "kg-3",
+   "name": "Монтессори-сад «Әлем»",
+   "category": "kindergarten",
+   "lngLat": [
+    76.9154,
+    43.1995
+   ]
+  },
+  {
+   "id": "park-1",
+   "name": "Ботанический сад",
+   "category": "park",
+   "lngLat": [
+    76.9148,
+    43.2228
+   ]
+  },
+  {
+   "id": "park-2",
+   "name": "Парк Первого Президента",
+   "category": "park",
+   "lngLat": [
+    76.8868,
+    43.189
+   ]
+  },
+  {
+   "id": "park-3",
+   "name": "Терренкур вдоль р. Есентай",
+   "category": "park",
+   "lngLat": [
+    76.9348,
+    43.2085
+   ]
+  },
+  {
+   "id": "park-4",
+   "name": "Сквер у реки Малая Алматинка",
+   "category": "park",
+   "lngLat": [
+    76.9625,
+    43.216
+   ]
+  },
+  {
+   "id": "park-5",
+   "name": "Парк «Кок-Тобе» (канатка)",
+   "category": "park",
+   "lngLat": [
+    76.954,
+    43.2335
+   ]
+  },
+  {
+   "id": "mall-1",
+   "name": "MEGA Alma-Ata",
+   "category": "mall",
+   "lngLat": [
+    76.8925,
+    43.2019
+   ]
+  },
+  {
+   "id": "mall-2",
+   "name": "Esentai Mall",
+   "category": "mall",
+   "lngLat": [
+    76.9277,
+    43.2186
+   ]
+  },
+  {
+   "id": "mall-3",
+   "name": "Dostyk Plaza",
+   "category": "mall",
+   "lngLat": [
+    76.9567,
+    43.2333
+   ]
+  },
+  {
+   "id": "mall-4",
+   "name": "Tau Galleria",
+   "category": "mall",
+   "lngLat": [
+    76.9178,
+    43.2098
+   ]
+  },
+  {
+   "id": "tr-1",
+   "name": "Остановка «Аль-Фараби — Розыбакиева»",
+   "category": "transport",
+   "lngLat": [
+    76.895,
+    43.203
+   ]
+  },
+  {
+   "id": "tr-2",
+   "name": "Остановка «Аль-Фараби — Сейфуллина»",
+   "category": "transport",
+   "lngLat": [
+    76.933,
+    43.2175
+   ]
+  },
+  {
+   "id": "tr-3",
+   "name": "Остановка «Достык — Аль-Фараби»",
+   "category": "transport",
+   "lngLat": [
+    76.9575,
+    43.2192
+   ]
+  },
+  {
+   "id": "tr-4",
+   "name": "Станция метро «Абай»",
+   "category": "transport",
+   "lngLat": [
+    76.9262,
+    43.241
+   ]
+  },
+  {
+   "id": "tr-5",
+   "name": "Станция метро «Байконур»",
+   "category": "transport",
+   "lngLat": [
+    76.9364,
+    43.2404
+   ]
+  },
+  {
+   "id": "tr-6",
+   "name": "Остановка «Ремизовка»",
+   "category": "transport",
+   "lngLat": [
+    76.9108,
+    43.1992
+   ]
+  },
+  {
+   "id": "tr-7",
+   "name": "Остановка «Медеу — Достык»",
+   "category": "transport",
+   "lngLat": [
+    76.9612,
+    43.2088
+   ]
+  },
+  {
+   "id": "hl-1",
+   "name": "Клиника «Сункар»",
+   "category": "health",
+   "lngLat": [
+    76.904,
+    43.209
+   ]
+  },
+  {
+   "id": "hl-2",
+   "name": "Медцентр «Достык»",
+   "category": "health",
+   "lngLat": [
+    76.953,
+    43.2245
+   ]
+  },
+  {
+   "id": "sp-1",
+   "name": "Фитнес-клуб World Class",
+   "category": "sport",
+   "lngLat": [
+    76.921,
+    43.214
+   ]
+  },
+  {
+   "id": "sp-2",
+   "name": "Каток «Медеу» (15 мин)",
+   "category": "sport",
+   "lngLat": [
+    76.964,
+    43.205
+   ]
+  },
+  {
+   "id": "sp-3",
+   "name": "Теннисный центр",
+   "category": "sport",
+   "lngLat": [
+    76.91,
+    43.2165
+   ]
+  },
+  {
+   "id": "cu-1",
+   "name": "Казахфильм",
+   "category": "culture",
+   "lngLat": [
+    76.9015,
+    43.215
+   ]
+  },
+  {
+   "id": "cu-2",
+   "name": "Музей Кастеева",
+   "category": "culture",
+   "lngLat": [
+    76.9165,
+    43.228
+   ]
+  },
+  {
+   "id": "cu-3",
+   "name": "Театр им. Ауэзова",
+   "category": "culture",
+   "lngLat": [
+    76.929,
+    43.2425
+   ]
+  }
+ ],
+ "sectors": [
+  {
+   "id": "s0-0",
+   "label": "Нижний ярус · сектор 1",
+   "tier": 0,
+   "index": 0,
+   "category": "c",
+   "price": 3000,
+   "seats": 736
+  },
+  {
+   "id": "s0-1",
+   "label": "Нижний ярус · сектор 2",
+   "tier": 0,
+   "index": 1,
+   "category": "c",
+   "price": 3000,
+   "seats": 736
+  },
+  {
+   "id": "s0-2",
+   "label": "Нижний ярус · сектор 3",
+   "tier": 0,
+   "index": 2,
+   "category": "b",
+   "price": 7000,
+   "seats": 736
+  },
+  {
+   "id": "s0-3",
+   "label": "Нижний ярус · сектор 4",
+   "tier": 0,
+   "index": 3,
+   "category": "a",
+   "price": 12000,
+   "seats": 736
+  },
+  {
+   "id": "s0-4",
+   "label": "Нижний ярус · сектор 5",
+   "tier": 0,
+   "index": 4,
+   "category": "a",
+   "price": 12000,
+   "seats": 736
+  },
+  {
+   "id": "s0-5",
+   "label": "Нижний ярус · сектор 6",
+   "tier": 0,
+   "index": 5,
+   "category": "a",
+   "price": 12000,
+   "seats": 736
+  },
+  {
+   "id": "s0-6",
+   "label": "Нижний ярус · сектор 7",
+   "tier": 0,
+   "index": 6,
+   "category": "b",
+   "price": 7000,
+   "seats": 736
+  },
+  {
+   "id": "s0-7",
+   "label": "Нижний ярус · сектор 8",
+   "tier": 0,
+   "index": 7,
+   "category": "c",
+   "price": 3000,
+   "seats": 736
+  },
+  {
+   "id": "s0-8",
+   "label": "Нижний ярус · сектор 9",
+   "tier": 0,
+   "index": 8,
+   "category": "c",
+   "price": 3000,
+   "seats": 736
+  },
+  {
+   "id": "s0-9",
+   "label": "Нижний ярус · сектор 10",
+   "tier": 0,
+   "index": 9,
+   "category": "c",
+   "price": 3000,
+   "seats": 736
+  },
+  {
+   "id": "s0-10",
+   "label": "Нижний ярус · сектор 11",
+   "tier": 0,
+   "index": 10,
+   "category": "b",
+   "price": 7000,
+   "seats": 736
+  },
+  {
+   "id": "s0-11",
+   "label": "Нижний ярус · сектор 12",
+   "tier": 0,
+   "index": 11,
+   "category": "a",
+   "price": 12000,
+   "seats": 736
+  },
+  {
+   "id": "s0-12",
+   "label": "Нижний ярус · сектор 13",
+   "tier": 0,
+   "index": 12,
+   "category": "vip",
+   "price": 25000,
+   "seats": 736
+  },
+  {
+   "id": "s0-13",
+   "label": "Нижний ярус · сектор 14",
+   "tier": 0,
+   "index": 13,
+   "category": "a",
+   "price": 12000,
+   "seats": 736
+  },
+  {
+   "id": "s0-14",
+   "label": "Нижний ярус · сектор 15",
+   "tier": 0,
+   "index": 14,
+   "category": "b",
+   "price": 7000,
+   "seats": 736
+  },
+  {
+   "id": "s0-15",
+   "label": "Нижний ярус · сектор 16",
+   "tier": 0,
+   "index": 15,
+   "category": "c",
+   "price": 3000,
+   "seats": 736
+  },
+  {
+   "id": "s1-0",
+   "label": "Верхний ярус · сектор 17",
+   "tier": 1,
+   "index": 0,
+   "category": "c",
+   "price": 3000,
+   "seats": 756
+  },
+  {
+   "id": "s1-1",
+   "label": "Верхний ярус · сектор 18",
+   "tier": 1,
+   "index": 1,
+   "category": "c",
+   "price": 3000,
+   "seats": 756
+  },
+  {
+   "id": "s1-2",
+   "label": "Верхний ярус · сектор 19",
+   "tier": 1,
+   "index": 2,
+   "category": "b",
+   "price": 7000,
+   "seats": 756
+  },
+  {
+   "id": "s1-3",
+   "label": "Верхний ярус · сектор 20",
+   "tier": 1,
+   "index": 3,
+   "category": "a",
+   "price": 12000,
+   "seats": 756
+  },
+  {
+   "id": "s1-4",
+   "label": "Верхний ярус · сектор 21",
+   "tier": 1,
+   "index": 4,
+   "category": "a",
+   "price": 12000,
+   "seats": 756
+  },
+  {
+   "id": "s1-5",
+   "label": "Верхний ярус · сектор 22",
+   "tier": 1,
+   "index": 5,
+   "category": "a",
+   "price": 12000,
+   "seats": 756
+  },
+  {
+   "id": "s1-6",
+   "label": "Верхний ярус · сектор 23",
+   "tier": 1,
+   "index": 6,
+   "category": "b",
+   "price": 7000,
+   "seats": 756
+  },
+  {
+   "id": "s1-7",
+   "label": "Верхний ярус · сектор 24",
+   "tier": 1,
+   "index": 7,
+   "category": "c",
+   "price": 3000,
+   "seats": 756
+  },
+  {
+   "id": "s1-8",
+   "label": "Верхний ярус · сектор 25",
+   "tier": 1,
+   "index": 8,
+   "category": "c",
+   "price": 3000,
+   "seats": 756
+  },
+  {
+   "id": "s1-9",
+   "label": "Верхний ярус · сектор 26",
+   "tier": 1,
+   "index": 9,
+   "category": "c",
+   "price": 3000,
+   "seats": 756
+  },
+  {
+   "id": "s1-10",
+   "label": "Верхний ярус · сектор 27",
+   "tier": 1,
+   "index": 10,
+   "category": "b",
+   "price": 7000,
+   "seats": 756
+  },
+  {
+   "id": "s1-11",
+   "label": "Верхний ярус · сектор 28",
+   "tier": 1,
+   "index": 11,
+   "category": "a",
+   "price": 12000,
+   "seats": 756
+  },
+  {
+   "id": "s1-12",
+   "label": "Верхний ярус · сектор 29",
+   "tier": 1,
+   "index": 12,
+   "category": "a",
+   "price": 12000,
+   "seats": 756
+  },
+  {
+   "id": "s1-13",
+   "label": "Верхний ярус · сектор 30",
+   "tier": 1,
+   "index": 13,
+   "category": "a",
+   "price": 12000,
+   "seats": 756
+  },
+  {
+   "id": "s1-14",
+   "label": "Верхний ярус · сектор 31",
+   "tier": 1,
+   "index": 14,
+   "category": "b",
+   "price": 7000,
+   "seats": 756
+  },
+  {
+   "id": "s1-15",
+   "label": "Верхний ярус · сектор 32",
+   "tier": 1,
+   "index": 15,
+   "category": "c",
+   "price": 3000,
+   "seats": 756
+  }
+ ]
+}
